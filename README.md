@@ -48,7 +48,7 @@ They all fight with arnis sticks and a giant tsinelas (flip-flop).
 | Smash (hold to charge) | K | G | K | Triangle / Y |
 | Special (full bar) | L | H | L | R1 or R2 |
 | Jump (twice in the air) | Space | Space or R | I | Cross / A |
-| Dodge | Shift | Left Shift or T | U | Circle / B |
+| Dodge | Shift | Left Shift or T | U or Right Shift | Circle / B |
 | Pause | Esc or P | Esc or P | Esc or P | Options / Start |
 
 On a phone or tablet, the game shows a stick and buttons on the screen.
